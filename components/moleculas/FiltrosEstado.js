@@ -63,7 +63,7 @@ const styles = StyleSheet.create({
     marginRight: 8,
   },
   filterButtonActive: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
   },
   filterButtonText: {
     fontSize: 14,

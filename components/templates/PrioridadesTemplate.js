@@ -27,7 +27,7 @@ const PrioridadesTemplate = ({ navigation }) => {
   if (loading) {
     return (
       <View style={styles.loadingContainer}>
-        <ActivityIndicator size="large" color="#023E8A" />
+        <ActivityIndicator size="large" color="#4338CA" />
         <Text style={styles.loadingText}>Cargando prioridades...</Text>
       </View>
     );
@@ -125,7 +125,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   retryButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingHorizontal: 20,
     paddingVertical: 10,
     borderRadius: 8,
@@ -138,7 +138,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     paddingHorizontal: 16,
     paddingVertical: 12,
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     marginBottom: 16,
   },
   sectionTitle: {

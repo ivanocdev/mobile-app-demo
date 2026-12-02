@@ -68,7 +68,7 @@ const ConfirmarPendienteScreen = ({ route, navigation }) => {
     <View style={styles.container}>
       <ScrollView showsVerticalScrollIndicator={false}>
         <View style={styles.headerContainer}>
-          <MaterialIcons name="assignment" size={30} color="#023E8A" />
+          <MaterialIcons name="assignment" size={30} color="#4338CA" />
           <Text style={styles.headerSubtitle}>
             Escanea el código QR de la ubicación para confirmar
           </Text>
@@ -101,7 +101,7 @@ const ConfirmarPendienteScreen = ({ route, navigation }) => {
               <View style={styles.detailItem}>
                 <Text style={styles.detailLabel}>Ubicación</Text>
                 <View style={styles.locationBadge}>
-                  <MaterialIcons name="place" size={16} color="#023E8A" />
+                  <MaterialIcons name="place" size={16} color="#4338CA" />
                   <Text style={styles.locationText}>{pendiente.ubicacion}</Text>
                 </View>
               </View>
@@ -196,7 +196,7 @@ const styles = StyleSheet.create({
     shadowRadius: 3.84,
     elevation: 5,
     borderLeftWidth: 4,
-    borderLeftColor: "#023E8A",
+    borderLeftColor: "#4338CA",
   },
   productHeader: {
     flexDirection: "row",
@@ -216,7 +216,7 @@ const styles = StyleSheet.create({
   productCode: {
     fontSize: 14,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
   },
   productDetails: {
     borderTopWidth: 1,
@@ -261,7 +261,7 @@ const styles = StyleSheet.create({
   locationText: {
     fontSize: 12,
     fontWeight: "600",
-    color: "#023E8A",
+    color: "#4338CA",
     marginLeft: 4,
   },
   instructionsContainer: {
@@ -280,7 +280,7 @@ const styles = StyleSheet.create({
     width: 24,
     height: 24,
     borderRadius: 12,
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     justifyContent: "center",
     alignItems: "center",
     marginRight: 12,
@@ -298,20 +298,20 @@ const styles = StyleSheet.create({
   },
   boldText: {
     fontWeight: "600",
-    color: "#023E8A",
+    color: "#4338CA",
   },
   buttonContainer: {
     margin: 16,
     marginTop: 8,
   },
   validateButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
     padding: 16,
     borderRadius: 12,
-    shadowColor: "#023E8A",
+    shadowColor: "#4338CA",
     shadowOffset: {
       width: 0,
       height: 4,

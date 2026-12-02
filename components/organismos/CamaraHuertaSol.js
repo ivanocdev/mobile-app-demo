@@ -406,7 +406,7 @@ const styles = StyleSheet.create({
     position: "absolute",
     width: 30,
     height: 30,
-    borderColor: "#023E8A",
+    borderColor: "#4338CA",
   },
   topLeft: {
     top: -2,
@@ -465,7 +465,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   scanButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingHorizontal: 30,
     paddingVertical: 15,
     borderRadius: 30,

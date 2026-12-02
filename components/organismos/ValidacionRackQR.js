@@ -157,7 +157,7 @@ const styles = StyleSheet.create({
     marginBottom: 10,
   },
   rackCode: {
-    color: "#023E8A",
+    color: "#4338CA",
     fontSize: 24,
     fontWeight: "bold",
     textAlign: "center",
@@ -178,7 +178,7 @@ const styles = StyleSheet.create({
     position: "absolute",
     width: 30,
     height: 30,
-    borderColor: "#023E8A",
+    borderColor: "#4338CA",
   },
   topLeft: {
     top: -2,

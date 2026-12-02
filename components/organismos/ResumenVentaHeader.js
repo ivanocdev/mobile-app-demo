@@ -79,7 +79,7 @@ const styles = StyleSheet.create({
   codigo: {
     fontSize: 16,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
   },
   infoContainer: {
     padding: 16,
@@ -115,7 +115,7 @@ const styles = StyleSheet.create({
   statValue: {
     fontSize: 20,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
   },
   statLabel: {
     fontSize: 12,

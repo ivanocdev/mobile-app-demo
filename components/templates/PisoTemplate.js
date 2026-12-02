@@ -146,7 +146,7 @@ const PisoTemplate = ({
         style={styles.bajarButton}
         onPress={handleBajarCajaWithSuggestion}
       >
-        <FontAwesome6 name="box-archive" size={20} color="#023E8A" />
+        <FontAwesome6 name="box-archive" size={20} color="#4338CA" />
         <Text style={styles.bajarButtonText}>Bajar a Piso</Text>
       </TouchableOpacity>
     </View>
@@ -156,7 +156,7 @@ const PisoTemplate = ({
     <View style={styles.container}>
       {loading ? (
         <View style={styles.loadingContainer}>
-          <ActivityIndicator size="large" color="#023E8A" />
+          <ActivityIndicator size="large" color="#4338CA" />
           <Text style={styles.loadingText}>Cargando historial...</Text>
         </View>
       ) : (
@@ -259,7 +259,7 @@ const styles = StyleSheet.create({
   },
   bajarButtonText: {
     fontSize: 12,
-    color: "#023E8A",
+    color: "#4338CA",
     fontWeight: "500",
     marginLeft: 4,
   },

@@ -47,7 +47,7 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 18,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
     marginBottom: 10,
     textAlign: "center",
   },
@@ -68,7 +68,7 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
   },
   okButton: {
-    backgroundColor: "#007bff",
+    backgroundColor: "#4F46E5",
   },
   cancelButton: {
     backgroundColor: "#6c757d",

@@ -584,7 +584,7 @@ const EscanearEntradaTemplate = ({ navigation, onEntradaComplete, marca }) => {
   if (!permission) {
     return (
       <View style={styles.centerContainer}>
-        <ActivityIndicator size="large" color="#023E8A" />
+        <ActivityIndicator size="large" color="#4338CA" />
         <Text style={styles.loadingText}>
           Solicitando permisos de cámara...
         </Text>
@@ -656,7 +656,7 @@ const EscanearEntradaTemplate = ({ navigation, onEntradaComplete, marca }) => {
 
       {updating && (
         <View style={styles.updatingOverlay}>
-          <ActivityIndicator size="large" color="#023E8A" />
+          <ActivityIndicator size="large" color="#4338CA" />
           <Text style={styles.updatingText}>Procesando entrada...</Text>
         </View>
       )}
@@ -704,7 +704,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   retryButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingHorizontal: 20,
     paddingVertical: 10,
     borderRadius: 8,
@@ -727,7 +727,7 @@ const styles = StyleSheet.create({
   productTitle: {
     fontSize: 16,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
     marginBottom: 8,
   },
   productName: {
@@ -816,7 +816,7 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
   },
   confirmButton: {
-    backgroundColor: "#007bff",
+    backgroundColor: "#4F46E5",
     paddingVertical: 15,
     paddingHorizontal: 30,
     borderRadius: 8,

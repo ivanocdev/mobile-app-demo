@@ -103,7 +103,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#f5f5f5",
   },
   header: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     padding: 20,
     paddingTop: 60,
   },

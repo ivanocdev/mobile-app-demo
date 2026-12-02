@@ -175,7 +175,7 @@ const SubirSueltoTemplate = ({
   if (!permission) {
     return (
       <View style={styles.centerContainer}>
-        <ActivityIndicator size="large" color="#023E8A" />
+        <ActivityIndicator size="large" color="#4338CA" />
         <Text style={styles.loadingText}>
           Solicitando permisos de cámara...
         </Text>
@@ -244,7 +244,7 @@ const SubirSueltoTemplate = ({
 
       {updating && (
         <View style={styles.updatingOverlay}>
-          <ActivityIndicator size="large" color="#023E8A" />
+          <ActivityIndicator size="large" color="#4338CA" />
           <Text style={styles.updatingText}>Creando pendiente...</Text>
         </View>
       )}
@@ -303,7 +303,7 @@ const styles = StyleSheet.create({
   },
   rackInfo: {
     fontSize: 13,
-    color: "#023E8A",
+    color: "#4338CA",
     fontWeight: "600",
     marginBottom: 2,
   },
@@ -331,7 +331,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   retryButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingHorizontal: 20,
     paddingVertical: 10,
     borderRadius: 8,

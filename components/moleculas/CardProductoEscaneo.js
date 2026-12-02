@@ -172,7 +172,7 @@ const styles = StyleSheet.create({
     borderRadius: 4,
     fontFamily: "monospace",
     fontSize: 16,
-    color: "#023E8A",
+    color: "#4338CA",
   },
   expirationValue: {
     color: "#dc3545",
@@ -183,11 +183,11 @@ const styles = StyleSheet.create({
     backgroundColor: "#e3f2fd",
     borderRadius: 8,
     borderLeftWidth: 4,
-    borderLeftColor: "#023E8A",
+    borderLeftColor: "#4338CA",
   },
   instructionText: {
     fontSize: 14,
-    color: "#023E8A",
+    color: "#4338CA",
     textAlign: "center",
     fontStyle: "italic",
   },

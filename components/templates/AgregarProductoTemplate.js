@@ -22,7 +22,7 @@ const AgregarProductoTemplate = ({ route, navigation }) => {
     navigation.setOptions({
       title: "Agregar Producto",
       headerStyle: {
-        backgroundColor: "#023E8A",
+        backgroundColor: "#4338CA",
       },
       headerTintColor: "#fff",
       headerTitleStyle: {
@@ -112,7 +112,7 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 24,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
     marginBottom: 8,
   },
   subtitle: {

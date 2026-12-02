@@ -139,7 +139,7 @@ const ProductosTemplate = ({ route, navigation }) => {
     navigation.setOptions({
       title: marca.nombre,
       headerStyle: {
-        backgroundColor: "#023E8A",
+        backgroundColor: "#4338CA",
       },
       headerTintColor: "#fff",
       headerTitleStyle: {
@@ -205,7 +205,7 @@ const ProductosTemplate = ({ route, navigation }) => {
   if (loading && !isSearching) {
     return (
       <View style={styles.centerContainer}>
-        <ActivityIndicator size="large" color="#023E8A" />
+        <ActivityIndicator size="large" color="#4338CA" />
         <Text style={styles.loadingText}>Cargando productos...</Text>
       </View>
     );
@@ -294,7 +294,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   retryButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingHorizontal: 20,
     paddingVertical: 10,
     borderRadius: 8,
@@ -314,7 +314,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   clearButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingHorizontal: 20,
     paddingVertical: 10,
     borderRadius: 8,
@@ -331,7 +331,7 @@ const styles = StyleSheet.create({
     width: 60,
     height: 60,
     borderRadius: 30,
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     justifyContent: "center",
     alignItems: "center",
     shadowColor: "#000",
@@ -350,7 +350,7 @@ const styles = StyleSheet.create({
     width: 60,
     height: 60,
     borderRadius: 30,
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     justifyContent: "center",
     alignItems: "center",
     shadowColor: "#000",

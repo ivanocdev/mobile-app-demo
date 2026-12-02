@@ -246,7 +246,7 @@ const VentasTemplate = ({ marcaId = null, navigation, route }) => {
   if (loading && !isSearching) {
     return (
       <View style={styles.centerContainer}>
-        <ActivityIndicator size="large" color="#023E8A" />
+        <ActivityIndicator size="large" color="#4338CA" />
         <Text style={styles.loadingText}>Cargando ventas...</Text>
       </View>
     );
@@ -307,7 +307,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   retryButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingHorizontal: 20,
     paddingVertical: 10,
     borderRadius: 8,
@@ -327,7 +327,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   clearButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingHorizontal: 20,
     paddingVertical: 10,
     borderRadius: 8,

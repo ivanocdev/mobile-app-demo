@@ -76,7 +76,7 @@ const styles = StyleSheet.create({
   productCode: {
     fontSize: 13,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
   },
   productName: {
     fontSize: 13,
@@ -102,7 +102,7 @@ const styles = StyleSheet.create({
   locationValue: {
     fontSize: 13,
     fontWeight: "600",
-    color: "#023E8A",
+    color: "#4338CA",
     backgroundColor: "#f0f0f0",
     paddingHorizontal: 6,
     paddingVertical: 2,

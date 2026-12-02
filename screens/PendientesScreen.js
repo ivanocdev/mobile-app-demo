@@ -65,7 +65,7 @@ const PendientesScreen = () => {
   if (loading && pendientes.length === 0) {
     return (
       <View style={styles.loadingContainer}>
-        <ActivityIndicator size="large" color="#023E8A" />
+        <ActivityIndicator size="large" color="#4338CA" />
         <Text style={styles.loadingText}>Cargando pendientes...</Text>
       </View>
     );
@@ -83,8 +83,8 @@ const PendientesScreen = () => {
           <RefreshControl
             refreshing={refreshing}
             onRefresh={loadPendientes}
-            colors={["#023E8A"]}
-            tintColor="#023E8A"
+            colors={["#4338CA"]}
+            tintColor="#4338CA"
           />
         }
         showsVerticalScrollIndicator={false}

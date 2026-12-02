@@ -60,7 +60,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#f5f5f5",
   },
   header: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingTop: 60,
     paddingBottom: 40,
     paddingHorizontal: 20,
@@ -115,7 +115,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   editButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingHorizontal: 30,
     paddingVertical: 12,
     borderRadius: 25,

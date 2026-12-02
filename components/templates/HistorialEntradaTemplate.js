@@ -39,7 +39,7 @@ const HistorialEntradaTemplate = ({
     <View style={styles.container}>
       {loading ? (
         <View style={styles.loadingContainer}>
-          <ActivityIndicator size="large" color="#023E8A" />
+          <ActivityIndicator size="large" color="#4338CA" />
           <Text style={styles.loadingText}>Cargando historial...</Text>
         </View>
       ) : (

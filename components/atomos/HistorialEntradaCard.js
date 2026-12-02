@@ -160,7 +160,7 @@ const HistorialEntradaCard = ({
 
       <TouchableOpacity style={styles.moverButton} onPress={confirmarMover}>
         <Text style={styles.moverText}>Mover a piso</Text>
-        <FontAwesome6 name="truck-ramp-box" size={24} color="#023E8A" />
+        <FontAwesome6 name="truck-ramp-box" size={24} color="#4338CA" />
       </TouchableOpacity>
 
       <CustomAlert

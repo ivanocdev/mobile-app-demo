@@ -12,7 +12,7 @@ const EscanearVentaScreen = ({ route, navigation }) => {
     navigation.setOptions({
       title: `Escanear Producto`,
       headerStyle: {
-        backgroundColor: "#023E8A",
+        backgroundColor: "#4338CA",
       },
       headerTintColor: "#fff",
       headerTitleStyle: {

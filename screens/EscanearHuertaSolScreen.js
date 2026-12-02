@@ -9,7 +9,7 @@ const EscanearHuertaSolScreen = ({ route, navigation }) => {
     navigation.setOptions({
       title: `Entrada - ${marca?.nombre || "FRUTALIA"}`,
       headerStyle: {
-        backgroundColor: "#023E8A",
+        backgroundColor: "#4338CA",
       },
       headerTintColor: "#fff",
       headerTitleStyle: {

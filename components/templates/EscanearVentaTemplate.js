@@ -286,7 +286,7 @@ const EscanearVentaTemplate = ({
   if (!permission) {
     return (
       <View style={styles.centerContainer}>
-        <ActivityIndicator size="large" color="#023E8A" />
+        <ActivityIndicator size="large" color="#4338CA" />
         <Text style={styles.loadingText}>
           Solicitando permisos de cámara...
         </Text>
@@ -340,7 +340,7 @@ const EscanearVentaTemplate = ({
 
       {updating && (
         <View style={styles.updatingOverlay}>
-          <ActivityIndicator size="large" color="#023E8A" />
+          <ActivityIndicator size="large" color="#4338CA" />
           <Text style={styles.updatingText}>Actualizando estado...</Text>
         </View>
       )}
@@ -373,7 +373,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   retryButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingHorizontal: 20,
     paddingVertical: 10,
     borderRadius: 8,

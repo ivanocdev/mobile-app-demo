@@ -608,7 +608,7 @@ const styles = StyleSheet.create({
   modalTitle: {
     fontSize: 18,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
     textAlign: "center",
     marginBottom: 15,
   },
@@ -628,7 +628,7 @@ const styles = StyleSheet.create({
   },
   rackOptionSelected: {
     backgroundColor: "#e3f2fd",
-    borderColor: "#023E8A",
+    borderColor: "#4338CA",
     borderWidth: 2,
   },
   rackInfo: {
@@ -636,7 +636,7 @@ const styles = StyleSheet.create({
   },
   selectedIndicator: {
     fontSize: 18,
-    color: "#023E8A",
+    color: "#4338CA",
     fontWeight: "bold",
   },
   modalCloseButton: {
@@ -668,7 +668,7 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 18,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
     marginBottom: 20,
     textAlign: "center",
   },
@@ -709,7 +709,7 @@ const styles = StyleSheet.create({
     color: "#666",
   },
   highlightedInput: {
-    borderColor: "#023E8A",
+    borderColor: "#4338CA",
     borderWidth: 2,
     backgroundColor: "#f0f8ff",
   },
@@ -723,7 +723,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   changeRackButton: {
-    backgroundColor: "#007bff",
+    backgroundColor: "#4F46E5",
     paddingHorizontal: 12,
     paddingVertical: 10,
     borderRadius: 8,
@@ -739,12 +739,12 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     marginVertical: 16,
     borderLeftWidth: 4,
-    borderLeftColor: "#023E8A",
+    borderLeftColor: "#4338CA",
   },
   summaryTitle: {
     fontSize: 16,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
     marginBottom: 8,
   },
   summaryText: {
@@ -796,7 +796,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#f9f9f9",
   },
   pickerOptionSelected: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
   },
   pickerOptionText: {
     fontSize: 14,

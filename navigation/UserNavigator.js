@@ -22,8 +22,10 @@ const UserNavigator = () => {
     <Tab.Navigator
       screenOptions={{
         headerShown: false,
+        tabBarActiveTintColor: "#4F46E5",
+        tabBarInactiveTintColor: "#667085",
         headerTitleAlign: "left",
-        headerStyle: { backgroundColor: "#023E8A" },
+        headerStyle: { backgroundColor: "#4338CA" },
         headerTintColor: "white",
         headerTitleStyle: {
           fontSize: 24,

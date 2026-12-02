@@ -169,7 +169,7 @@ const styles = StyleSheet.create({
     marginBottom: 30,
   },
   startScanButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     paddingHorizontal: 30,
     paddingVertical: 15,
     borderRadius: 30,
@@ -219,7 +219,7 @@ const styles = StyleSheet.create({
     position: "absolute",
     width: 20,
     height: 20,
-    borderColor: "#023E8A",
+    borderColor: "#4338CA",
     borderWidth: 3,
   },
   topLeft: {
@@ -249,7 +249,7 @@ const styles = StyleSheet.create({
   scanLine: {
     width: "100%",
     height: 2,
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     position: "absolute",
     opacity: 0.8,
   },

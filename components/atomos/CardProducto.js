@@ -67,7 +67,7 @@ const CardProducto = ({
             style={styles.actionButton}
             onPress={() => onPisoPress(producto)}
           >
-            <FontAwesome6 name="truck-ramp-box" size={15} color="#023E8A" />
+            <FontAwesome6 name="truck-ramp-box" size={15} color="#4338CA" />
           </TouchableOpacity>
 
           <Text style={styles.rack}>
@@ -137,7 +137,7 @@ const styles = StyleSheet.create({
     shadowRadius: 3.84,
     elevation: 5,
     borderLeftWidth: 4,
-    borderLeftColor: "#023E8A",
+    borderLeftColor: "#4338CA",
   },
   header: {
     flexDirection: "row",
@@ -148,7 +148,7 @@ const styles = StyleSheet.create({
   codigo: {
     fontSize: 14,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
   },
   rack: {
     fontSize: 12,

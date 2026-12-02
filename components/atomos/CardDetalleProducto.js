@@ -189,7 +189,7 @@ const styles = StyleSheet.create({
   rackValue: {
     fontSize: 14,
     fontWeight: "bold",
-    color: "#023E8A",
+    color: "#4338CA",
   },
   completedCard: {
     opacity: 0.6,

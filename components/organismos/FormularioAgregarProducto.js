@@ -139,18 +139,18 @@ const styles = StyleSheet.create({
   cancelButton: {
     backgroundColor: "#fff",
     borderWidth: 2,
-    borderColor: "#023E8A",
+    borderColor: "#4338CA",
     padding: 10,
     borderRadius: 8,
     alignItems: "center",
   },
   cancelButtonText: {
-    color: "#023E8A",
+    color: "#4338CA",
     fontSize: 16,
     fontWeight: "bold",
   },
   submitButton: {
-    backgroundColor: "#023E8A",
+    backgroundColor: "#4338CA",
     padding: 10,
     borderRadius: 8,
     alignItems: "center",

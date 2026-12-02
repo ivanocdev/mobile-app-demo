@@ -9,7 +9,7 @@ export default function MontacargaStack() {
   return (
     <Stack.Navigator
       screenOptions={{
-        headerStyle: { backgroundColor: "#023E8A" },
+        headerStyle: { backgroundColor: "#4338CA" },
         headerTintColor: "white",
         headerTitleAlign: "left",
         headerTitleStyle: {

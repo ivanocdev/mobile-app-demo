@@ -13,7 +13,7 @@ const CatalogoTemplate = ({ navigation }) => {
   if (loading) {
     return (
       <View style={styles.centerContainer}>
-        <ActivityIndicator size="large" color="#023E8A" />
+        <ActivityIndicator size="large" color="#4338CA" />
         <Text style={styles.loadingText}>Cargando marcas...</Text>
       </View>
     );

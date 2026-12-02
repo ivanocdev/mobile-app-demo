@@ -9,7 +9,7 @@ const BajarPisoScreen = ({ route, navigation }) => {
     navigation.setOptions({
       title: `Bajar a Piso - ${producto.nombre}`,
       headerStyle: {
-        backgroundColor: "#023E8A",
+        backgroundColor: "#4338CA",
       },
       headerTintColor: "#fff",
       headerTitleStyle: {

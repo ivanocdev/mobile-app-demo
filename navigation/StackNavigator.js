@@ -25,7 +25,7 @@ export default function StackNavigator() {
   return (
     <Stack.Navigator
       screenOptions={{
-        headerStyle: { backgroundColor: "#023E8A" },
+        headerStyle: { backgroundColor: "#4338CA" },
         headerTintColor: "white",
         headerTitleAlign: "left",
         headerTitleStyle: {
@@ -56,7 +56,7 @@ export default function StackNavigator() {
         options={{
           title: "Detalle de Venta",
           headerStyle: {
-            backgroundColor: "#023E8A",
+            backgroundColor: "#4338CA",
           },
           headerTintColor: "#fff",
           headerTitleStyle: {

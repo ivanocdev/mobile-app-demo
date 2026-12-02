@@ -9,7 +9,7 @@ const EscanearEntradaScreen = ({ route, navigation }) => {
     navigation.setOptions({
       title: `Entrada - ${marca?.nombre || "Productos"}`,
       headerStyle: {
-        backgroundColor: "#023E8A",
+        backgroundColor: "#4338CA",
       },
       headerTintColor: "#fff",
       headerTitleStyle: {
