@@ -243,6 +243,8 @@ const ProductosTemplate = ({ route, navigation }) => {
         refreshing={loading}
         onRefresh={() => fetchProductos(marca.id)}
         keyboardShouldPersistTaps="handled"
+        // Room for the two floating buttons so the last card can scroll clear of them.
+        contentContainerStyle={{ paddingBottom: 160 }}
       />
 
       <TouchableOpacity
