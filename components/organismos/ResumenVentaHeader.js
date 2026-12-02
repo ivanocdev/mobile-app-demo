@@ -19,7 +19,7 @@ const ResumenVentaHeader = ({ venta, totalProductos }) => {
   return (
     <View style={styles.container}>
       <View style={styles.header}>
-        <Text style={styles.title}>Detalle de Venta</Text>
+        <Text style={styles.title}>Detalle de venta</Text>
         <Text style={styles.codigo}>{venta.codigo || `#${venta.id}`}</Text>
       </View>
 

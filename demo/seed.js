@@ -220,7 +220,7 @@ for (let i = 0; i < 26; i++) {
       producto_id: p.id,
       cantidad,
       fecha_caducidad: null,
-      ubicacion: 'Almacen',
+      ubicacion: 'Almacén',
       estado: completed ? 'completado' : 'incompleto',
       escaneado: completed ? cantidad : 0,
     })
