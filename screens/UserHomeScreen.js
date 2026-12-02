@@ -1,53 +1,72 @@
-import { View, Text, TouchableOpacity, StyleSheet, Image } from "react-native";
+import { View, Text, TouchableOpacity, StyleSheet } from "react-native";
 import { useContext } from "react";
+import { Feather } from "@expo/vector-icons";
 import { AuthContext } from "../context/AuthContext";
+import { useUsuarios } from "../hooks/useUsuarios";
 
-const UserHomeScreen = ({ navigation }) => {
+// "Martín Ochoa" -> "MO"
+const iniciales = (nombre = "") =>
+  nombre
+    .trim()
+    .split(/\s+/)
+    .slice(0, 2)
+    .map((parte) => parte[0])
+    .join("")
+    .toUpperCase();
+
+const UserHomeScreen = () => {
   const { logout, user } = useContext(AuthContext);
+  const { usuarioActual } = useUsuarios();
 
-  const getUserName = () => {
-    if (user?.user_metadata?.full_name) {
-      return user.user_metadata.full_name;
-    }
-    if (user?.email) {
-      return user.email.split("@")[0].toUpperCase();
-    }
-    return "USUARIO";
-  };
-
-  const getUserEmail = () => {
-    return user?.email || "usuario@gmail.com";
-  };
+  const nombre =
+    usuarioActual?.nombres ||
+    user?.user_metadata?.full_name ||
+    user?.email?.split("@")[0] ||
+    "Usuario";
+  const correo = usuarioActual?.correo || user?.email || "";
+  const rol = usuarioActual?.roles?.nombre;
 
   return (
     <View style={styles.container}>
       <View style={styles.header}>
-        <View style={styles.profileSection}>
-          <View style={styles.profileImageContainer}>
-            <Image
-              source={{
-                uri:
-                  user?.user_metadata?.avatar_url ||
-                  "https://e7.pngegg.com/pngimages/782/114/png-clipart-profile-icon-circled-user-icon-icons-logos-emojis-users.png",
-              }}
-              style={styles.profileImage}
-            />
-            <View style={styles.cameraIcon}>
-              <Text style={styles.cameraEmoji}>📷</Text>
-            </View>
-          </View>
-          <Text style={styles.userName}>{getUserName()}</Text>
-          <Text style={styles.userEmail}>{getUserEmail()}</Text>
+        <View style={styles.avatar}>
+          <Text style={styles.avatarTexto}>{iniciales(nombre) || "U"}</Text>
         </View>
+        <Text style={styles.nombre}>{nombre}</Text>
+        {rol && (
+          <View style={styles.rol}>
+            <Text style={styles.rolTexto}>{rol}</Text>
+          </View>
+        )}
       </View>
 
       <View style={styles.content}>
-        <TouchableOpacity style={styles.editButton}>
-          <Text style={styles.editButtonText}>Edit Profile</Text>
-        </TouchableOpacity>
+        <View style={styles.tarjeta}>
+          <View style={styles.fila}>
+            <Feather name="mail" size={18} color="#667085" />
+            <View style={styles.filaTextos}>
+              <Text style={styles.etiqueta}>Correo</Text>
+              <Text style={styles.valor}>{correo || "—"}</Text>
+            </View>
+          </View>
+          {usuarioActual?.telefono ? (
+            <View style={[styles.fila, styles.filaBorde]}>
+              <Feather name="phone" size={18} color="#667085" />
+              <View style={styles.filaTextos}>
+                <Text style={styles.etiqueta}>Teléfono</Text>
+                <Text style={styles.valor}>{usuarioActual.telefono}</Text>
+              </View>
+            </View>
+          ) : null}
+        </View>
 
-        <TouchableOpacity style={styles.logoutButton} onPress={logout}>
-          <Text style={styles.logoutButtonText}>LOG OUT</Text>
+        <TouchableOpacity
+          style={styles.salir}
+          onPress={logout}
+          accessibilityRole="button"
+        >
+          <Feather name="log-out" size={18} color="#B42318" />
+          <Text style={styles.salirTexto}>Cerrar sesión</Text>
         </TouchableOpacity>
       </View>
     </View>
@@ -57,90 +76,96 @@ const UserHomeScreen = ({ navigation }) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#f5f5f5",
+    backgroundColor: "#F5F5F5",
   },
   header: {
     backgroundColor: "#4338CA",
-    paddingTop: 60,
-    paddingBottom: 40,
-    paddingHorizontal: 20,
-    borderBottomLeftRadius: 0,
-    borderBottomRightRadius: 0,
-  },
-  profileSection: {
     alignItems: "center",
+    paddingTop: 48,
+    paddingBottom: 28,
+    paddingHorizontal: 20,
   },
-  profileImageContainer: {
-    position: "relative",
-    marginBottom: 20,
-  },
-  profileImage: {
+  avatar: {
     width: 80,
     height: 80,
     borderRadius: 40,
-    backgroundColor: "#ffffff",
-    borderWidth: 3,
-    borderColor: "#ffffff",
-  },
-  cameraIcon: {
-    position: "absolute",
-    bottom: 0,
-    right: 0,
-    backgroundColor: "#ffffff",
-    borderRadius: 12,
-    width: 24,
-    height: 24,
-    justifyContent: "center",
+    backgroundColor: "rgba(255, 255, 255, 0.18)",
+    borderWidth: 2,
+    borderColor: "rgba(255, 255, 255, 0.5)",
     alignItems: "center",
+    justifyContent: "center",
+    marginBottom: 14,
   },
-  cameraEmoji: {
-    fontSize: 12,
+  avatarTexto: {
+    fontSize: 28,
+    fontWeight: "700",
+    color: "#FFFFFF",
   },
-  userName: {
-    fontSize: 24,
-    fontWeight: "bold",
-    color: "#ffffff",
-    marginBottom: 5,
-    letterSpacing: 1,
+  nombre: {
+    fontSize: 22,
+    fontWeight: "700",
+    color: "#FFFFFF",
   },
-  userEmail: {
-    fontSize: 14,
-    color: "#ffffff",
-    opacity: 0.9,
+  rol: {
+    marginTop: 8,
+    paddingHorizontal: 12,
+    paddingVertical: 4,
+    borderRadius: 999,
+    backgroundColor: "rgba(255, 255, 255, 0.18)",
+  },
+  rolTexto: {
+    fontSize: 13,
+    fontWeight: "600",
+    color: "#FFFFFF",
   },
   content: {
+    padding: 16,
+    gap: 16,
+  },
+  tarjeta: {
+    backgroundColor: "#FFFFFF",
+    borderRadius: 14,
+    borderWidth: 1,
+    borderColor: "#EAECF0",
+    paddingHorizontal: 16,
+  },
+  fila: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 12,
+    paddingVertical: 14,
+  },
+  filaBorde: {
+    borderTopWidth: 1,
+    borderTopColor: "#EAECF0",
+  },
+  filaTextos: {
     flex: 1,
-    paddingHorizontal: 20,
-    paddingTop: 40,
-    alignItems: "center",
   },
-  editButton: {
-    backgroundColor: "#4338CA",
-    paddingHorizontal: 30,
-    paddingVertical: 12,
-    borderRadius: 25,
-    marginBottom: 30,
-    minWidth: 150,
-    alignItems: "center",
+  etiqueta: {
+    fontSize: 12,
+    color: "#667085",
   },
-  editButtonText: {
-    color: "#ffffff",
-    fontSize: 16,
+  valor: {
+    marginTop: 2,
+    fontSize: 15,
+    color: "#101828",
+  },
+  salir: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 8,
+    height: 48,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: "#FDA29B",
+    backgroundColor: "#FFFFFF",
+  },
+  salirTexto: {
+    fontSize: 15,
     fontWeight: "600",
-  },
-  logoutButton: {
-    backgroundColor: "#e0e0e0",
-    paddingHorizontal: 30,
-    paddingVertical: 12,
-    borderRadius: 25,
-    minWidth: 150,
-    alignItems: "center",
-  },
-  logoutButtonText: {
-    color: "#666666",
-    fontSize: 16,
-    fontWeight: "600",
-    letterSpacing: 1,
+    color: "#B42318",
   },
 });
 
