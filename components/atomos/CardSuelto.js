@@ -73,7 +73,7 @@ const CardSuelto = ({ item, mostrarNombreProducto = false, onSubirSuelto }) => {
           onPress={() => onSubirSuelto && onSubirSuelto(item)}
         >
           <FontAwesome6 name="box-archive" size={16} color="#4338CA" />
-          <Text style={styles.subirButtonText}>Subir a Rack</Text>
+          <Text style={styles.subirButtonText}>Subir a rack</Text>
         </TouchableOpacity>
       </View>
     </View>

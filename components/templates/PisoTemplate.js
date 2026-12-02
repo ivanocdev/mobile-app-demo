@@ -147,7 +147,7 @@ const PisoTemplate = ({
         onPress={handleBajarCajaWithSuggestion}
       >
         <FontAwesome6 name="box-archive" size={20} color="#4338CA" />
-        <Text style={styles.bajarButtonText}>Bajar a Piso</Text>
+        <Text style={styles.bajarButtonText}>Bajar a piso</Text>
       </TouchableOpacity>
     </View>
   );
