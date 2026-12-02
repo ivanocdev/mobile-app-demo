@@ -75,21 +75,19 @@ const CardVenta = ({ venta, onPress, currentUser }) => {
             </View>
 
             <View style={styles.column}>
-              <Text style={styles.boldText}>Fecha</Text>
-              <Text style={styles.subText}>{formatDate(venta.fecha)}</Text>
+              <Text style={styles.label}>Fecha</Text>
+              <Text style={styles.value}>{formatDate(venta.fecha)}</Text>
             </View>
           </View>
 
           <View style={styles.row}>
             <View style={styles.column}>
-              <Text style={styles.boldText}>Cantidad</Text>
-              <Text style={styles.subText}>
-                {venta.cantidad_productos || 0}
-              </Text>
+              <Text style={styles.label}>Productos</Text>
+              <Text style={styles.value}>{venta.cantidad_productos || 0}</Text>
             </View>
             <View style={styles.column}>
-              <Text style={styles.boldText}>Total</Text>
-              <Text style={styles.subText}>{venta.cantidad_total || 0}</Text>
+              <Text style={styles.label}>Total</Text>
+              <Text style={styles.value}>{venta.cantidad_total || 0}</Text>
             </View>
           </View>
 
@@ -161,6 +159,17 @@ const styles = StyleSheet.create({
     fontSize: 13,
     fontWeight: "bold",
     color: "#333",
+  },
+  // Small gray label above a darker value: the number is what you scan for.
+  label: {
+    fontSize: 12,
+    color: "#667085",
+  },
+  value: {
+    marginTop: 1,
+    fontSize: 14,
+    fontWeight: "600",
+    color: "#101828",
   },
   subText: {
     fontSize: 12,
