@@ -54,7 +54,7 @@ export default function StackNavigator() {
         name="DetalleVenta"
         component={DetalleVentaScreen}
         options={{
-          title: "Detalle de Venta",
+          title: "Detalle de venta",
           headerStyle: {
             backgroundColor: "#4338CA",
           },
@@ -74,25 +74,25 @@ export default function StackNavigator() {
       <Stack.Screen
         name="AgregarProducto"
         component={AgregarProductoScreen}
-        options={{ title: "Agregar Producto" }}
+        options={{ title: "Agregar producto" }}
       />
 
       <Stack.Screen
         name="EscanearVenta"
         component={EscanearVentaScreen}
-        options={{ title: "EscanearVenta" }}
+        options={{ title: "Escanear venta" }}
       />
 
       <Stack.Screen
         name="EscanearEntrada"
         component={EscanearEntradaScreen}
-        options={{ title: "EscanearEntrada" }}
+        options={{ title: "Escanear entrada" }}
       />
 
       <Stack.Screen
         name="EscanearHuertaSol"
         component={EscanearHuertaSolScreen}
-        options={{ title: "EscanearHuertaSol" }}
+        options={{ title: "Escanear entrada" }}
       />
 
       <Stack.Screen
@@ -116,25 +116,25 @@ export default function StackNavigator() {
       <Stack.Screen
         name="BajarPiso"
         component={BajarPisoScreen}
-        options={{ title: "Bajar a Piso" }}
+        options={{ title: "Bajar a piso" }}
       />
 
       <Stack.Screen
         name="SubirSuelto"
         component={SubirSueltoScreen}
-        options={{ title: "Subir Suelto" }}
+        options={{ title: "Subir suelto" }}
       />
 
       <Stack.Screen
         name="PendienteScreen"
         component={PendientesScreen}
-        options={{ title: "PendientesScreen" }}
+        options={{ title: "Pendientes" }}
       />
 
       <Stack.Screen
         name="ConfirmarPendienteScreen"
         component={ConfirmarPendienteScreen}
-        options={{ title: "Confirmar Pendientes" }}
+        options={{ title: "Confirmar pendiente" }}
       />
 
       <Stack.Screen

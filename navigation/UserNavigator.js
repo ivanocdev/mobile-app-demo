@@ -67,6 +67,7 @@ const UserNavigator = () => {
             name="Almacen"
             component={StackNavigator}
             options={{
+              tabBarLabel: "Almacén",
               tabBarIcon: ({ color }) => (
                 <Feather name="package" size={24} color={color} />
               ),
@@ -99,6 +100,7 @@ const UserNavigator = () => {
         name="Configuracion"
         component={UserHomeScreen}
         options={{
+          tabBarLabel: "Configuración",
           tabBarIcon: ({ color }) => (
             <Feather name="settings" size={24} color={color} />
           ),

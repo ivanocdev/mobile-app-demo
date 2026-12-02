@@ -141,17 +141,17 @@ const HistorialEntradaCard = ({
         </Text>
       )}
       <Text style={styles.label}>
-        Fecha caducidad:{" "}
+        Caducidad:{" "}
         <Text style={styles.value}>{formatDate(item.fecha_caducidad)}</Text>
       </Text>
       <Text style={styles.label}>
         Cantidad: <Text style={styles.value}>{item.cantidad}</Text>
       </Text>
       <Text style={styles.label}>
-        Codigo de barras: <Text style={styles.value}>{item.codigo_barras}</Text>
+        Código de barras: <Text style={styles.value}>{item.codigo_barras}</Text>
       </Text>
       <Text style={styles.label}>
-        Ubicacion:{" "}
+        Ubicación:{" "}
         <Text style={styles.value}>{item.racks?.codigo_rack || "N/A"}</Text>
       </Text>
       <View style={[styles.statusBadge, { backgroundColor: statusColor }]}>

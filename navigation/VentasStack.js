@@ -29,12 +29,12 @@ export default function VentasStack() {
       <Stack.Screen
         name="DetalleVenta"
         component={DetalleVentaScreen}
-        options={{ title: "DetalleVenta" }}
+        options={{ title: "Detalle de venta" }}
       />
       <Stack.Screen
         name="EscanearVenta"
         component={EscanearVentaScreen}
-        options={{ title: "EscanearVenta" }}
+        options={{ title: "Escanear venta" }}
       />
 
       <Stack.Screen
@@ -46,7 +46,7 @@ export default function VentasStack() {
       <Stack.Screen
         name="BajarPiso"
         component={BajarPisoScreen}
-        options={{ title: "Bajar a Piso" }}
+        options={{ title: "Bajar a piso" }}
       />
     </Stack.Navigator>
   );

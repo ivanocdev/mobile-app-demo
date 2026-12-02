@@ -508,7 +508,7 @@ const ProductoEscaneadoForm = ({
 
       <CustomAlert
         visible={showLocationAlert}
-        title="Ubicacion del producto"
+        title="Ubicación del producto"
         message={
           productoEncontrado?.nombre
             ? `¿Donde ubicaras "${productoEncontrado.nombre}"?`

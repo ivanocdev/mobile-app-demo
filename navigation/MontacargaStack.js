@@ -26,7 +26,7 @@ export default function MontacargaStack() {
       <Stack.Screen
         name="ConfirmarPendienteScreen"
         component={ConfirmarPendienteScreen}
-        options={{ title: "Confirmar Pendiente" }}
+        options={{ title: "Confirmar pendiente" }}
       />
     </Stack.Navigator>
   );

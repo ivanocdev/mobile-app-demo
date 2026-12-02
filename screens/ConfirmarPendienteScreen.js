@@ -88,7 +88,7 @@ const ConfirmarPendienteScreen = ({ route, navigation }) => {
 
           <View style={styles.productDetails}>
             <View style={styles.detailItem}>
-              <Text style={styles.detailLabel}>Codigo Barras</Text>
+              <Text style={styles.detailLabel}>Código de barras</Text>
               <Text style={styles.codigoBarras}>{pendiente.codigo_barras}</Text>
             </View>
 
