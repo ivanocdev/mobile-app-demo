@@ -56,7 +56,7 @@ const CardPiso = ({ item, mostrarNombreProducto = false }) => {
         Ubicación: <Text style={styles.value}>Piso</Text>
       </Text>
       <Text style={styles.label}>
-        Código de barras: <Text style={styles.value}>{item.codigo_barras}</Text>
+        Código de barras: <Text style={styles.value}>{item.codigo_barras || "—"}</Text>
       </Text>
       <View style={[styles.statusBadge, { backgroundColor: statusColor }]}>
         <Text style={styles.statusText}>{statusText}</Text>

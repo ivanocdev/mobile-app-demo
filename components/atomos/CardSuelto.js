@@ -61,7 +61,7 @@ const CardSuelto = ({ item, mostrarNombreProducto = false, onSubirSuelto }) => {
           </Text>
           <Text style={styles.label}>
             Código de barras:{" "}
-            <Text style={styles.value}>{item.codigo_barras}</Text>
+            <Text style={styles.value}>{item.codigo_barras || "—"}</Text>
           </Text>
           <View style={[styles.statusBadge, { backgroundColor: statusColor }]}>
             <Text style={styles.statusText}>{statusText}</Text>

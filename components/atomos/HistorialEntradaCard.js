@@ -148,7 +148,7 @@ const HistorialEntradaCard = ({
         Cantidad: <Text style={styles.value}>{item.cantidad}</Text>
       </Text>
       <Text style={styles.label}>
-        Código de barras: <Text style={styles.value}>{item.codigo_barras}</Text>
+        Código de barras: <Text style={styles.value}>{item.codigo_barras || "—"}</Text>
       </Text>
       <Text style={styles.label}>
         Ubicación:{" "}
