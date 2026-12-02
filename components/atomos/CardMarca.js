@@ -4,11 +4,8 @@ import {
   Text,
   StyleSheet,
   TouchableOpacity,
-  Dimensions,
 } from "react-native";
 import { SvgUri } from "react-native-svg";
-
-const { width: screenWidth } = Dimensions.get("window");
 
 const CardMarca = ({ marca, onPress }) => {
   const [svgError, setSvgError] = useState(false);
@@ -45,7 +42,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     padding: 20,
     marginBottom: 8,
-    width: screenWidth * 0.9,
+    width: "100%",
     height: 200,
     justifyContent: "center",
     alignItems: "center",

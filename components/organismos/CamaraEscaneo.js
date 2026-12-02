@@ -4,13 +4,17 @@ import {
   Text,
   StyleSheet,
   Dimensions,
+  Platform,
   TouchableOpacity,
   ActivityIndicator,
   Alert,
 } from "react-native";
 import { CameraView } from "expo-camera";
 
-const { width, height } = Dimensions.get("window");
+// In the web demo the app lives in a phone-width column (see App.js).
+const ventana = Dimensions.get("window");
+const width = Platform.OS === "web" ? Math.min(ventana.width, 480) : ventana.width;
+const height = ventana.height;
 
 const CamaraEscaneo = ({
   onBarCodeScanned,
