@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Rackly Móvil",
+    "slug": "rackly-movil",
+    "version": "1.0.3",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dev.ivx.rackly",
+      "infoPlist": {
+        "NSCameraUsageDescription": "La cámara se usa para escanear códigos de barras y QR de racks."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": ["android.permission.CAMERA"],
+      "package": "dev.ivx.rackly"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "name": "Rackly Móvil"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        { "cameraPermission": "La cámara se usa para escanear códigos de barras y QR de racks." }
+      ]
+    ]
+  }
+}
