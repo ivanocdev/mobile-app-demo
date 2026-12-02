@@ -39,83 +39,70 @@ const CardProducto = ({
 
   const total = cantidadPiso + cantidadSuelto + cantidadRack;
 
+  const racks =
+    producto.cajas && producto.cajas.length > 0
+      ? [
+          ...new Set(
+            producto.cajas
+              .filter((caja) => caja.cantidad > 0)
+              .map((caja) => caja.racks?.codigo_rack)
+              .filter(Boolean)
+          ),
+        ].join(", ") || "Sin rack"
+      : "Sin rack";
+
+  const cifras = [
+    { etiqueta: "Total", valor: total || 0, destacada: true },
+    { etiqueta: "Tarimas", valor: totalTarimasConSuelto || 0 },
+    { etiqueta: "En rack", valor: cantidadRack || 0 },
+    { etiqueta: "Piso", valor: cantidadPiso },
+    { etiqueta: "Sueltos", valor: cantidadSuelto },
+  ];
+
+  // Same names as the screens they open (Tarimas, Suelto, Piso).
+  const acciones = [
+    { etiqueta: "Tarimas", icono: <FontAwesome name="cube" size={14} color="#4338CA" />, onPress: onHistorialPress },
+    { etiqueta: "Suelto", icono: <MaterialCommunityIcons name="elevator-up" size={16} color="#4338CA" />, onPress: onSueltoPress },
+    { etiqueta: "Piso", icono: <FontAwesome6 name="truck-ramp-box" size={14} color="#4338CA" />, onPress: onPisoPress },
+  ];
+
   return (
     <View style={styles.card}>
       <View style={styles.header}>
         <Text style={styles.codigo}>#{producto.codigo}</Text>
-
-        <View style={styles.actionsContainer}>
-          <TouchableOpacity
-            style={styles.actionButton}
-            onPress={() => onHistorialPress(producto)}
-          >
-            <FontAwesome name="cube" size={15} color="#e67e22" />
-          </TouchableOpacity>
-
-          <TouchableOpacity
-            style={styles.actionButton}
-            onPress={() => onSueltoPress(producto)}
-          >
-            <MaterialCommunityIcons
-              name="elevator-up"
-              size={15}
-              color="#8a0202ff"
-            />
-          </TouchableOpacity>
-
-          <TouchableOpacity
-            style={styles.actionButton}
-            onPress={() => onPisoPress(producto)}
-          >
-            <FontAwesome6 name="truck-ramp-box" size={15} color="#4338CA" />
-          </TouchableOpacity>
-
-          <Text style={styles.rack}>
-            {producto.cajas && producto.cajas.length > 0
-              ? [
-                  ...new Set(
-                    producto.cajas
-                      .filter((caja) => caja.cantidad > 0)
-                      .map((caja) => caja.racks?.codigo_rack)
-                      .filter(Boolean)
-                  ),
-                ].join(", ") || "N/A"
-              : "N/A"}
-          </Text>
-        </View>
+        <Text style={styles.rack} numberOfLines={1}>
+          {racks}
+        </Text>
       </View>
 
-      <View style={styles.content}>
-        <Text style={styles.nombre} numberOfLines={2}>
-          {producto.nombre}
-        </Text>
+      <Text style={styles.nombre} numberOfLines={2}>
+        {producto.nombre}
+      </Text>
 
-        <View style={styles.footer}>
-          <View style={styles.cantidadContainer}>
-            <Text style={styles.cantidadLabel}>Total</Text>
-            <Text style={styles.cantidad}>{total || 0}</Text>
+      <View style={styles.cifras}>
+        {cifras.map((c) => (
+          <View key={c.etiqueta} style={styles.cifra}>
+            <Text style={styles.cifraEtiqueta}>{c.etiqueta}</Text>
+            <Text style={[styles.cifraValor, c.destacada && styles.cifraDestacada]}>
+              {c.valor}
+            </Text>
           </View>
+        ))}
+      </View>
 
-          <View style={styles.cantidadContainer}>
-            <Text style={styles.cantidadLabel}>Tarimas</Text>
-            <Text style={styles.cantidad}>{totalTarimasConSuelto || 0}</Text>
-          </View>
-
-          <View style={styles.cantidadContainer}>
-            <Text style={styles.cantidadLabel}>En Rack</Text>
-            <Text style={styles.cantidad}>{cantidadRack || 0}</Text>
-          </View>
-
-          <View style={styles.cantidadContainer}>
-            <Text style={styles.cantidadLabel}>Piso</Text>
-            <Text style={styles.cantidad}>{cantidadPiso}</Text>
-          </View>
-
-          <View style={styles.cantidadContainer}>
-            <Text style={styles.cantidadLabel}>Sueltos</Text>
-            <Text style={styles.cantidad}>{cantidadSuelto}</Text>
-          </View>
-        </View>
+      <View style={styles.acciones}>
+        {acciones.map((a) => (
+          <TouchableOpacity
+            key={a.etiqueta}
+            style={styles.accion}
+            onPress={() => a.onPress(producto)}
+            accessibilityRole="button"
+            accessibilityLabel={`Ver ${a.etiqueta.toLowerCase()} de ${producto.nombre}`}
+          >
+            {a.icono}
+            <Text style={styles.accionTexto}>{a.etiqueta}</Text>
+          </TouchableOpacity>
+        ))}
       </View>
     </View>
   );
@@ -124,79 +111,86 @@ const CardProducto = ({
 const styles = StyleSheet.create({
   card: {
     backgroundColor: "white",
-    borderRadius: 12,
+    borderRadius: 14,
     padding: 16,
     marginVertical: 6,
     marginHorizontal: 16,
-    shadowColor: "#000",
-    shadowOffset: {
-      width: 0,
-      height: 2,
-    },
-    shadowOpacity: 0.1,
-    shadowRadius: 3.84,
-    elevation: 5,
-    borderLeftWidth: 4,
-    borderLeftColor: "#4338CA",
+    borderWidth: 1,
+    borderColor: "#EAECF0",
   },
   header: {
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
-    marginBottom: 8,
+    gap: 12,
+    marginBottom: 6,
   },
   codigo: {
-    fontSize: 14,
-    fontWeight: "bold",
+    fontSize: 13,
+    fontWeight: "700",
     color: "#4338CA",
   },
   rack: {
+    flexShrink: 1,
     fontSize: 12,
     fontWeight: "600",
-    color: "#666",
-    backgroundColor: "#f0f0f0",
-    paddingHorizontal: 8,
+    color: "#475467",
+    backgroundColor: "#F2F4F7",
+    paddingHorizontal: 10,
     paddingVertical: 4,
-    borderRadius: 12,
-  },
-  content: {
-    flex: 1,
+    borderRadius: 999,
+    overflow: "hidden",
   },
   nombre: {
     fontSize: 16,
     fontWeight: "600",
-    color: "#333",
-    marginBottom: 8,
-    lineHeight: 20,
+    color: "#101828",
+    marginBottom: 12,
+    lineHeight: 21,
   },
-  footer: {
+  cifras: {
     flexDirection: "row",
-    alignItems: "center",
     justifyContent: "space-between",
   },
-  cantidadContainer: {
+  cifra: {
     alignItems: "center",
+    minWidth: 52,
   },
-  cantidadLabel: {
-    fontSize: 12,
-    color: "#666",
+  cifraEtiqueta: {
+    fontSize: 11,
+    color: "#667085",
     marginBottom: 2,
   },
-  cantidad: {
-    fontSize: 18,
-    fontWeight: "bold",
-    color: "#2ecc71",
+  cifraValor: {
+    fontSize: 17,
+    fontWeight: "700",
+    color: "#344054",
   },
-  actionsContainer: {
+  cifraDestacada: {
+    color: "#4338CA",
+  },
+  acciones: {
     flexDirection: "row",
-    gap: 12,
+    gap: 8,
+    marginTop: 14,
+    paddingTop: 12,
+    borderTopWidth: 1,
+    borderTopColor: "#F2F4F7",
   },
-  actionButton: {
-    padding: 8,
-    backgroundColor: "#f8f9fa",
-    borderRadius: 8,
-    borderWidth: 1,
-    borderColor: "#e2e8f0",
+  accion: {
+    flex: 1,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 6,
+    height: 36,
+    borderRadius: 10,
+    backgroundColor: "#EEF2FF",
+  },
+  accionTexto: {
+    fontSize: 13,
+    fontWeight: "600",
+    color: "#4338CA",
   },
 });
 
