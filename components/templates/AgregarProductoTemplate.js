@@ -20,7 +20,7 @@ const AgregarProductoTemplate = ({ route, navigation }) => {
 
   useEffect(() => {
     navigation.setOptions({
-      title: "Agregar Producto",
+      title: "Agregar producto",
       headerStyle: {
         backgroundColor: "#4338CA",
       },
@@ -75,7 +75,7 @@ const AgregarProductoTemplate = ({ route, navigation }) => {
       >
         <View style={styles.content}>
           <View style={styles.header}>
-            <Text style={styles.title}>Nuevo Producto</Text>
+            <Text style={styles.title}>Nuevo producto</Text>
             <Text style={styles.subtitle}>Marca: {marca.nombre}</Text>
           </View>
 

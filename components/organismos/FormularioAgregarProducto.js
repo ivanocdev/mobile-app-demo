@@ -76,7 +76,7 @@ const FormularioAgregarProducto = ({
     <View style={styles.container}>
       <View style={styles.formContainer}>
         <InputProducto
-          label="Código del Producto"
+          label="Código del producto"
           value={formData.codigo}
           onChangeText={(text) => handleInputChange("codigo", text)}
           placeholder="Ingresa el código del producto"
@@ -86,7 +86,7 @@ const FormularioAgregarProducto = ({
         />
 
         <InputProducto
-          label="Nombre del Producto"
+          label="Nombre del producto"
           value={formData.nombre}
           onChangeText={(text) => handleInputChange("nombre", text)}
           placeholder="Ingresa el nombre del producto"
@@ -115,7 +115,7 @@ const FormularioAgregarProducto = ({
           {loading ? (
             <ActivityIndicator size="small" color="#fff" />
           ) : (
-            <Text style={styles.submitButtonText}>Agregar Producto</Text>
+            <Text style={styles.submitButtonText}>Agregar producto</Text>
           )}
         </TouchableOpacity>
       </View>
@@ -132,36 +132,40 @@ const styles = StyleSheet.create({
   },
   buttonContainer: {
     flexDirection: "row",
-    justifyContent: "space-between",
+    gap: 12,
     marginTop: 30,
     paddingTop: 20,
   },
   cancelButton: {
+    flex: 1,
+    height: 48,
     backgroundColor: "#fff",
-    borderWidth: 2,
-    borderColor: "#4338CA",
-    padding: 10,
-    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: "#D0D5DD",
+    borderRadius: 12,
     alignItems: "center",
+    justifyContent: "center",
   },
   cancelButtonText: {
-    color: "#4338CA",
+    color: "#344054",
     fontSize: 16,
-    fontWeight: "bold",
+    fontWeight: "600",
   },
   submitButton: {
-    backgroundColor: "#4338CA",
-    padding: 10,
-    borderRadius: 8,
+    flex: 1,
+    height: 48,
+    backgroundColor: "#4F46E5",
+    borderRadius: 12,
     alignItems: "center",
+    justifyContent: "center",
   },
   submitButtonText: {
     color: "#fff",
     fontSize: 16,
-    fontWeight: "bold",
+    fontWeight: "600",
   },
   disabledButton: {
-    backgroundColor: "#ccc",
+    backgroundColor: "#C7D2FE",
   },
 });
 
